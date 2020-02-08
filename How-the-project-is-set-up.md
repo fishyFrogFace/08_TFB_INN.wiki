@@ -5,4 +5,5 @@ The contributor will then:
 - clone the repository and make a new branch or create a new fork
 - write code and push it to their branch or fork
 - create a pull request
-The 
+
+After the pull request is created, another contributor can approve it and it can then be merged with the master branch. An explanation of branches can also be found in the contribution guidelines.
