@@ -14,8 +14,21 @@ git checkout my_feature_name
 To check what branch you are currently working on, you can check the status from the terminal.
 ![Check what branch you are on](https://i.imgur.com/NpYnbZn.png)
 
+### Stashing changes
+If you have made changes to the code that aren't committed, you will not be able to change branch.
+![Can't change branch](https://i.imgur.com/qmvROt8.png)
+You might not be ready to commit the code just yet, in that case you can stash your changes.
+```
+git stash
+```
+Now your changes will be removed and stored in the stash and you can change branches. If you want your changes back, you can apply them again. This also works after you've changed branches. So if you make changes and discover that you are in the wrong branch, you can stash the changes, switch branch and apply the stash.
+```
+git stash apply
+```
+
 ## Developing and pushing a new feature
 - When developing a feature, a new branch should be created.
+- If possible, team members should be writing code in different parts of the project. That way, large merge conflicts can be avoided.
 - Always check what branch you are on and what files are added or currently contain changes.
 ```
 git status
