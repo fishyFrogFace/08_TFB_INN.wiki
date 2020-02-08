@@ -20,5 +20,13 @@ git push origin my_feature_name
 - When a feature is done, create a pull request from the GitHub website.
 
 ## Creating a pull request
-Navigate to the GitHub repository in your browser. You will then be presented with your recently pushed branches.
+- Navigate to the GitHub repository in your browser. You will then be presented with your recently pushed branches.
+
 ![Compare & pull request](https://i.imgur.com/cHtuDJp.png)
+- Click the button **Compare & pull request**
+
+![Create pull request](https://i.imgur.com/XVuKV73.png)
+- Add the whole team as reviewers
+- Click the button **Create pull request**
+- Wait until someone reviews your code and TravisCI has completed the test run
+- 
