@@ -7,12 +7,12 @@ git checkout -b my_feature_name
 ```
 git status
 ```
-- **Write descriptive commit messages.**
+- **Write short and descriptive commit messages.** A message like "Fixed the bug that stops users from logging in" makes it a lot easier to tell what has been done, than messages like "Fixed some things". (Learn more about avoiding poor commit messages.)[https://www.codelord.net/2015/03/16/bad-commit-messages-hall-of-shame/]
 - Make new commits often. When pushing to a feature branch, your code does not have to be perfect. **Small commits should be the norm.**
 ```
 git add src/components/NewComponent.tsx
 git status
-git commit -m "Made a new component"
+git commit -m "Made a component for testing "
 git push origin my_feature_name
 ```
 - Pushes directly to master should be avoided when possible. Pushing to master triggers a build of the code and the application will deploy if the tests pass.
