@@ -1,5 +1,5 @@
 ## What is a branch?
-In practice, when a branch is created, it is a copy of the master. Here you can work on a feature without any interruptions from other contributors. A new branch can be created from your terminal.
+In practice, when a branch is created, it is a copy of the master. Here you can work on a feature without any interruptions from other contributors. Master is the main branch, where production code is located. A new branch can be created from your terminal.
 ```
 git checkout -b my_feature_name
 ```
