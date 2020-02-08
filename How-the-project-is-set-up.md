@@ -19,3 +19,10 @@ The pipeline steps are as follows:
 - If the tests pass, TravisCI will deploy the build folder to Netlify.
 - Netlify is set to auto publish any deploy, so when the build is received, Netlify will publish it.
 - The changes are now visible on the [production website](https://happy-mestorf-86773b.netlify.com/)!
+
+## TravisCI
+The steps TravisCI performs is defined in the project's .travis.yml file. To add, remove or edit build, testing and deployment steps you can edit this file and push it to the repo. Documentation can be [found here](https://docs.travis-ci.com/user/customizing-the-build). TravisCI also runs tests on commits pushed to branches. A running build is shown as a yellow dot next to the branch name, a successful build shows a green check mark and a failed build shows a red cross.
+The [build history](https://travis-ci.org/fishyFrogFace/08_TFB_INN/builds/) is public, so anyone with the link can view the logs. If your build fails, this is where you would find the error message that appears. Locate the build that belongs to your branch and scroll down.
+
+## Netlify
+Netlify is also configured to have [public logs](https://app.netlify.com/sites/happy-mestorf-86773b/deploys), but you are greatly encouraged to create an account or you won't be able to view the whole history. These logs will tell you when the last deploy was made and when the latest deploy was published.
