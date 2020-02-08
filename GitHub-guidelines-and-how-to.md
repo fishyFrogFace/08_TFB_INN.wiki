@@ -1,8 +1,21 @@
-## Developing and pushing a new feature
-- When developing a feature, a new branch should be created.
+## What is a branch?
+In practice, when a branch is created, it is a copy of the master. Here you can work on a feature without any interruptions from other contributors. A new branch can be created from your terminal.
 ```
 git checkout -b my_feature_name
 ```
+You can easily switch between branches as you go. Switching branch will change your files accordingly. If you do a checkout of master, the code in your project folder will be identical to master.
+```
+git checkout master
+```
+When switching back to the branch we created, the code will change to match that branch.
+```
+git checkout my_feature_name
+```
+To check what branch you are currently working on, you can check the status from the terminal.
+![Check what branch you are on](https://i.imgur.com/NpYnbZn.png)
+
+## Developing and pushing a new feature
+- When developing a feature, a new branch should be created.
 - Always check what branch you are on and what files are added or currently contain changes.
 ```
 git status
