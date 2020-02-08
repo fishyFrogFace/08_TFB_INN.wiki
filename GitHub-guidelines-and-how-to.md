@@ -19,6 +19,6 @@ git push origin my_feature_name
 - Whenever you create new components and features, **new tests should also be created**.
 - When a feature is done, create a pull request from the GitHub website.
 
-![Compare & pull request](https://i.imgur.com/cHtuDJp.png)
 ## Creating a pull request
 Navigate to the GitHub repository in your browser. You will then be presented with your recently pushed branches.
+![Compare & pull request](https://i.imgur.com/cHtuDJp.png)
