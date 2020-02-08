@@ -28,5 +28,12 @@ git push origin my_feature_name
 ![Create pull request](https://i.imgur.com/XVuKV73.png)
 - Add the whole team as reviewers
 - Click the button **Create pull request**
+- Merge master into your branch. If there are no merge conflicts, you can push a button to do an automatic merge. You can also do this from the command line before creating the pull request. To do this, you have to be on your branch. See the section about branches for instructions on how to check this.
+```
+git pull origin master
+git push origin my_feature_name
+```
 - Wait until someone reviews your code and TravisCI has completed the test run
-- 
+
+![Merge pull request](https://i.imgur.com/pHz1BpF.png)
+- Click the button **Merge pull request**
