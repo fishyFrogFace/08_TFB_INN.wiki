@@ -7,8 +7,8 @@ git checkout -b my_feature_name
 ```
 git status
 ```
-- Write descriptive commit messages.
-- Make new commits often. When pushing to a feature branch, your code does not have to be perfect. Small commits should be the norm.
+- _Write descriptive commit messages._
+- Make new commits often. When pushing to a feature branch, your code does not have to be perfect. _Small commits should be the norm._
 ```
 git add src/components/NewComponent.tsx
 git status
