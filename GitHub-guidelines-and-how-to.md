@@ -16,4 +16,5 @@ git commit -m "Made a new component"
 git push origin my_feature_name
 ```
 - Pushes directly to master should be avoided when possible. Pushing to master triggers a build of the code and the application will deploy if the tests pass.
+- Whenever you create new components and features, **new tests should also be created**.
 - When a feature is done, create a pull request from the GitHub website.
