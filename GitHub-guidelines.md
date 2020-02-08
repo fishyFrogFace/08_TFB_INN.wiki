@@ -1,6 +1,8 @@
 ## Developing and pushing a new feature
 - When developing a feature, a new branch should be created.
-```git checkout -b my_feature_name```
+```
+git checkout -b my_feature_name
+```
 - Always check what branch you are on and what files are added or currently contain changes.
 ### `git status`
 - Write descriptive commit messages.
