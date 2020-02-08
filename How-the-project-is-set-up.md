@@ -16,7 +16,7 @@ When branches are merged into master, or changes are pushed directly to master, 
 
 The pipeline steps are as follows:
 - [TravisCI](https://travis-ci.org/) fetches the code from the master branch, build the project and start running the tests.
-- If the tests pass, TravisCI will deploy the build folder to Netlify.
+- If the tests pass, TravisCI will deploy the build folder to [Netlify](https://www.netlify.com).
 - Netlify is set to auto publish any deploy, so when the build is received, Netlify will publish it.
 - The changes are now visible on the [production website](https://happy-mestorf-86773b.netlify.com/)!
 
